@@ -1,0 +1,12 @@
+function Certificates() {
+  return (
+    <div id="projects" className="bg-white p-5 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+      <h2 className="text-lg font-bold border-b pb-2 mb-2">Certificates</h2>
+      <ul className="list-disc ml-5">
+        <li>HTML & CSS -freecodecamp</li>
+        <li>React - SimplyLearn</li>
+      </ul>
+    </div>
+  );
+}
+export default Certificates;
